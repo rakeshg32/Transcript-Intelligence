@@ -1,0 +1,6 @@
+category,count,avg_sentiment_score,pct_negative,avg_negative_ratio,avg_action_items,has_competitor_mention_pct
+incident_response,54,3.17,53.7,0.23,3.98,37.04
+customer_support,15,3.35,40.0,0.18,4.0,13.33
+renewal_risk,18,3.66,22.22,0.1,3.89,50.0
+product_feedback,9,4.19,0.0,0.02,4.0,11.11
+internal_planning,4,4.12,0.0,0.01,4.0,0.0

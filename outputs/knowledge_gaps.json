@@ -1,0 +1,539 @@
+[
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Outage - Remediation Plan Review",
+    "incident_date": "2026-03-16 09:30:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Cobalt Software - Q2 Planning",
+    "incident_date": "2026-04-11 14:15:00+00:00",
+    "affected_call": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "affected_date": "2026-04-17 09:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Cobalt Software - Q2 Planning",
+    "incident_date": "2026-04-11 14:15:00+00:00",
+    "affected_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "affected_date": "2026-04-15 12:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Meridian Capital - Service Reliability Discussion",
+    "incident_date": "2026-03-14 11:45:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Meridian Capital - Service Reliability Discussion",
+    "incident_date": "2026-03-14 11:45:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Outage - Customer Impact Assessment",
+    "incident_date": "2026-03-12 13:45:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Outage - Customer Impact Assessment",
+    "incident_date": "2026-03-12 13:45:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility",
+    "incident_date": "2026-03-12 15:45:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "URGENT: Blackridge Investments - Complete Loss of Threat Visibility",
+    "incident_date": "2026-03-12 15:45:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues",
+    "incident_date": "2026-03-14 17:15:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #5889 - Ridgeline Logistics Detect Latency Issues",
+    "incident_date": "2026-03-14 17:15:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact",
+    "incident_date": "2026-03-12 12:15:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Northstar Pharma - Urgent: Detect Outage Impact",
+    "incident_date": "2026-03-12 12:15:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "INCIDENT: Detect Pipeline Failure - War Room",
+    "incident_date": "2026-03-10 13:15:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "INCIDENT: Detect Pipeline Failure - War Room",
+    "incident_date": "2026-03-10 13:15:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Blackridge Investments - HIPAA Compliance Review",
+    "incident_date": "2026-04-21 14:15:00+00:00",
+    "affected_call": "Support Case #8811 - Blackridge Investments Custom Compliance Template",
+    "affected_date": "2026-04-25 17:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Blackridge Investments - HIPAA Compliance Review",
+    "incident_date": "2026-04-21 14:15:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Outage - Escalation Bridge",
+    "incident_date": "2026-03-11 11:00:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Outage - Escalation Bridge",
+    "incident_date": "2026-03-11 11:00:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Bridgeport Health - Renewal Finalization",
+    "incident_date": "2026-04-23 13:30:00+00:00",
+    "affected_call": "Support Case #8811 - Blackridge Investments Custom Compliance Template",
+    "affected_date": "2026-04-25 17:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Bridgeport Health - Renewal Finalization",
+    "incident_date": "2026-04-23 13:30:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Team - Sprint Planning",
+    "incident_date": "2026-02-05 14:15:00+00:00",
+    "affected_call": "Aegis / Brightpath Commerce - Detect Module Deployment",
+    "affected_date": "2026-02-11 09:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Coastal Living Co - Protect Module Expansion",
+    "incident_date": "2026-04-19 15:15:00+00:00",
+    "affected_call": "Support Case #8811 - Blackridge Investments Custom Compliance Template",
+    "affected_date": "2026-04-25 17:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #8179 - Clearwater Medical Overage Charges Dispute",
+    "incident_date": "2026-04-10 17:30:00+00:00",
+    "affected_call": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "affected_date": "2026-04-17 09:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #8179 - Clearwater Medical Overage Charges Dispute",
+    "incident_date": "2026-04-10 17:30:00+00:00",
+    "affected_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "affected_date": "2026-04-15 12:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout",
+    "incident_date": "2026-04-22 12:30:00+00:00",
+    "affected_call": "Support Case #8811 - Blackridge Investments Custom Compliance Template",
+    "affected_date": "2026-04-25 17:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #3536 - Stratos Cloud LogVault Integration Timeout",
+    "incident_date": "2026-04-22 12:30:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Ironworks Corp - Vendor Comparison Discussion",
+    "incident_date": "2026-04-14 13:45:00+00:00",
+    "affected_call": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "affected_date": "2026-04-17 09:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Ironworks Corp - Vendor Comparison Discussion",
+    "incident_date": "2026-04-14 13:45:00+00:00",
+    "affected_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "affected_date": "2026-04-15 12:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Brightpath Commerce - Detect Module Deployment",
+    "incident_date": "2026-02-11 09:15:00+00:00",
+    "affected_call": "Aegis / Brightpath Commerce - Detect Module Deployment",
+    "affected_date": "2026-02-11 09:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "All Hands - April Update",
+    "incident_date": "2026-04-26 11:45:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing",
+    "incident_date": "2026-03-11 17:45:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #3266 - Trailhead Marketplace Detect Alerts Not Firing",
+    "incident_date": "2026-03-11 17:45:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "incident_date": "2026-03-15 14:30:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "incident_date": "2026-03-15 14:30:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Helix Data - Post-Incident Review",
+    "incident_date": "2026-03-17 11:45:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Pinnacle Insurance - Detect Roadmap Review",
+    "incident_date": "2026-04-16 13:00:00+00:00",
+    "affected_call": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "affected_date": "2026-04-17 09:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps",
+    "incident_date": "2026-03-13 10:30:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #6573 - Ridgeline Logistics Detect Data Gaps",
+    "incident_date": "2026-03-13 10:30:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Coastal Living Co - Onboarding Kickoff",
+    "incident_date": "2026-02-04 11:00:00+00:00",
+    "affected_call": "Aegis / Brightpath Commerce - Detect Module Deployment",
+    "affected_date": "2026-02-11 09:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Coastal Living Co - Onboarding Kickoff",
+    "incident_date": "2026-02-04 11:00:00+00:00",
+    "affected_call": "Aegis / Coastal Living Co - Onboarding Kickoff",
+    "affected_date": "2026-02-04 11:00:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Comply v2 - Adoption Metrics Review",
+    "incident_date": "2026-04-22 14:45:00+00:00",
+    "affected_call": "Support Case #8811 - Blackridge Investments Custom Compliance Template",
+    "affected_date": "2026-04-25 17:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Comply v2 - Adoption Metrics Review",
+    "incident_date": "2026-04-22 14:45:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #9856 - Silverline Brands Backup Window Exceeded",
+    "incident_date": "2026-04-12 09:00:00+00:00",
+    "affected_call": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "affected_date": "2026-04-17 09:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #9856 - Silverline Brands Backup Window Exceeded",
+    "incident_date": "2026-04-12 09:00:00+00:00",
+    "affected_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "affected_date": "2026-04-15 12:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Protect Team - Quarterly Planning",
+    "incident_date": "2026-02-23 12:45:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Contract Discussion",
+    "affected_date": "2026-02-25 15:00:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Forge Industries - PCI DSS Compliance Review",
+    "incident_date": "2026-04-09 11:15:00+00:00",
+    "affected_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "affected_date": "2026-04-15 12:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "incident_date": "2026-04-15 12:30:00+00:00",
+    "affected_call": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "affected_date": "2026-04-17 09:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "incident_date": "2026-04-15 12:30:00+00:00",
+    "affected_call": "Support Case #6147 - Summit Trust Detect Alert Delays",
+    "affected_date": "2026-04-15 12:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #7615 - Crestline Wealth Group Policy Sync Delay",
+    "incident_date": "2026-04-27 10:15:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Protect Performance - Scalability Concerns",
+    "incident_date": "2026-04-15 16:45:00+00:00",
+    "affected_call": "Aegis / Axiom Labs - Multi-Year Renewal",
+    "affected_date": "2026-04-17 09:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "incident_date": "2026-04-28 12:45:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Support Case #3286 - Vanta Health Systems API Integration Error",
+    "incident_date": "2026-02-03 10:00:00+00:00",
+    "affected_call": "Aegis / Coastal Living Co - Onboarding Kickoff",
+    "affected_date": "2026-02-04 11:00:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Outage - Root Cause Analysis",
+    "incident_date": "2026-03-14 14:30:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Outage - Root Cause Analysis",
+    "incident_date": "2026-03-14 14:30:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "URGENT: Cobalt Software - Aegis Detect Dashboard Down",
+    "incident_date": "2026-03-10 13:15:00+00:00",
+    "affected_call": "ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance",
+    "affected_date": "2026-03-15 14:30:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "URGENT: Cobalt Software - Aegis Detect Dashboard Down",
+    "incident_date": "2026-03-10 13:15:00+00:00",
+    "affected_call": "Aegis / Helix Data - Post-Incident Review",
+    "affected_date": "2026-03-17 11:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "Detect Team - Reliability Sprint Retro",
+    "incident_date": "2026-04-28 10:45:00+00:00",
+    "affected_call": "Aegis / Atlas Precision - Annual Review & Renewal",
+    "affected_date": "2026-04-28 12:45:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Incident Communication Gap",
+    "incident_call": "SOC 2 Type II - Final Review",
+    "incident_date": "2026-04-20 09:30:00+00:00",
+    "affected_call": "Support Case #8811 - Blackridge Investments Custom Compliance Template",
+    "affected_date": "2026-04-25 17:15:00+00:00",
+    "impact": "Customer-facing teams unaware of ongoing incidents",
+    "recommendation": "Improve incident communication to all teams, not just engineering"
+  },
+  {
+    "gap_type": "Competitive Intelligence Not Reaching Planning",
+    "detail": "22 external calls mentioned competitors, but only 0 planning calls discussed them",
+    "impact": "Product decisions may not reflect competitive pressure",
+    "recommendation": "Create regular competitive briefings for product/eng teams"
+  }
+]

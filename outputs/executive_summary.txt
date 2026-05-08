@@ -1,0 +1,38 @@
+# EXECUTIVE SUMMARY
+==================================================
+
+## Dataset Overview
+• Total transcripts analyzed: 100
+• Time period: 2026-02-03 to 2026-04-28
+• External calls: 66 (66.0%)
+• Internal calls: 29 (29.0%)
+• Support calls: 5 (5.0%)
+
+## Key Insights
+
+###  Churn Risk
+• 7 CRITICAL risk accounts need immediate attention:
+  - quantumedge.com (score: 95, last call: Aegis / Quantum Edge - Renewal Concerns)
+  - cobaltsoftware.com (score: 75, last call: Aegis / Cobalt Software - Q2 Planning)
+  - trailheadmkt.com (score: 75, last call: Aegis / Trailhead Marketplace - Renewal Confirmation)
+• 5 additional HIGH risk accounts
+
+###  Top Product Priorities (by customer voice)
+1. **REPORTING**: 87 mentions (31 competitive, 17 in renewals)
+2. **COMPLIANCE**: 71 mentions (27 competitive, 15 in renewals)
+3. **RELIABILITY**: 69 mentions (28 competitive, 10 in renewals)
+4. **INTEGRATIONS**: 50 mentions (13 competitive, 8 in renewals)
+5. **PERFORMANCE**: 41 mentions (9 competitive, 5 in renewals)
+
+### Customer Interaction Quality
+ Positive ending rate: 57.7%
+ Escalation rate: 74.6%
+ High action item load: Track completion rates. High action items may indicate reactive vs proactive support.
+ High escalation rate: Review root causes. May indicate gaps in first-line support training or authorization.
+
+### Cross-Functional Gaps
+ Incident Communication Gap: Customer-facing teams unaware of ongoing incidents
+ Incident Communication Gap: Customer-facing teams unaware of ongoing incidents
+ Incident Communication Gap: Customer-facing teams unaware of ongoing incidents
+
+==================================================

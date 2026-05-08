@@ -1,0 +1,19 @@
+{
+  "total_customer_calls": 71,
+  "avg_duration": 30.1,
+  "avg_action_items": 4.0,
+  "patterns": [
+    {
+      "finding": "High action item load",
+      "detail": "68 calls (95.8%) generated 4+ action items",
+      "recommendation": "Track completion rates. High action items may indicate reactive vs proactive support."
+    },
+    {
+      "finding": "High escalation rate",
+      "detail": "53 calls (74.6%) mentioned escalations",
+      "recommendation": "Review root causes. May indicate gaps in first-line support training or authorization."
+    }
+  ],
+  "positive_ending_rate": 57.7,
+  "escalation_rate": 74.6
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "pattern": "High Negative Sentiment in Renewals",
+    "severity": "HIGH",
+    "count": 3,
+    "percentage": 16.7,
+    "insight": "3 renewal calls (16.7%) show high negative sentiment. This indicates elevated churn risk.",
+    "example_ids": [
+      "01KQ1DCC80852AE384C898C9",
+      "01KQ4529010F423FD9DB40BD",
+      "01KQEDE682B4A8D67C657CF1"
+    ]
+  },
+  {
+    "pattern": "Prolonged Incident Response Calls",
+    "severity": "MEDIUM",
+    "count": 14,
+    "avg_duration": 47.1,
+    "insight": "14 incident calls exceeded 75th percentile duration. May indicate complex issues or unclear ownership.",
+    "example_ids": [
+      "01KQ2217B066855A3B7814CB",
+      "01KQ2331EFD78BF3B1CAB747",
+      "01KQ351E141926AB7CAB668D"
+    ]
+  },
+  {
+    "pattern": "Competitor Mentions Drive Negative Sentiment",
+    "severity": "HIGH",
+    "count": 32,
+    "sentiment_diff": -0.65,
+    "insight": "Calls mentioning competitors have 0.65 lower sentiment scores on average. Indicates competitive pressure.",
+    "example_ids": [
+      "01KQ7BF0D56037FF89DC89B6",
+      "01KQ2D93184912F0147315E7",
+      "01KQ2331EFD78BF3B1CAB747"
+    ]
+  }
+]

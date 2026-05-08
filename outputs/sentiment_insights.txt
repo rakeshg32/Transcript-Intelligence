@@ -1,0 +1,13 @@
+ **Overall Sentiment**: 3.42/5.0
+
+🔍 **Sentiment by Call Type**:
+  • Internal: 3.48/5.0 (31.0% negative overall)
+  • External: 3.43/5.0 (40.9% negative overall)
+  • Support: 2.86/5.0 (60.0% negative overall)
+
+ **Trends**: Sentiment is improving
+
+ **Key Concerns**:
+  • High Negative Sentiment in Renewals (HIGH): 3 renewal calls (16.7%) show high negative sentiment. This indicates elevated churn risk.
+  • Prolonged Incident Response Calls (MEDIUM): 14 incident calls exceeded 75th percentile duration. May indicate complex issues or unclear ownership.
+  • Competitor Mentions Drive Negative Sentiment (HIGH): Calls mentioning competitors have 0.65 lower sentiment scores on average. Indicates competitive pressure.

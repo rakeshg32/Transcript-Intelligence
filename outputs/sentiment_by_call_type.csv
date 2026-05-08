@@ -1,0 +1,4 @@
+call_type,count,avg_sentiment_score,avg_positive_ratio,avg_negative_ratio,pct_negative_overall,pct_positive_overall,avg_duration_minutes,avg_action_items
+internal,29,3.48,0.22,0.16,31.03,68.97,30.79,4.0
+external,66,3.43,0.31,0.17,40.91,59.09,30.47,3.95
+support,5,2.86,0.06,0.25,60.0,40.0,25.34,4.0

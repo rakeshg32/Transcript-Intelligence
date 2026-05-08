@@ -1,0 +1,33 @@
+account,risk_score,risk_level,avg_sentiment,negative_ratio,has_competitor_mention,has_renewal_discussion,total_calls,recent_calls_30d,avg_action_items,latest_call_date,latest_call_title
+quantumedge.com,95,CRITICAL,2.4,0.34,True,True,1,1,4.0,2026-03-19 16:00:00+00:00,Aegis / Quantum Edge - Renewal Concerns
+cobaltsoftware.com,75,CRITICAL,2.6,0.32,True,False,2,1,4.0,2026-04-11 14:15:00+00:00,Aegis / Cobalt Software - Q2 Planning
+trailheadmkt.com,75,CRITICAL,2.95,0.34,True,True,2,2,4.0,2026-04-05 14:30:00+00:00,Aegis / Trailhead Marketplace - Renewal Confirmation
+northstarpharma.com,75,CRITICAL,2.1,0.53,True,False,2,2,4.0,2026-03-15 14:30:00+00:00,ESCALATION: Northstar Pharma - Detect Outage Impact on Compliance
+novaretail.com,75,CRITICAL,2.45,0.37,True,False,2,1,4.0,2026-03-21 11:15:00+00:00,Aegis / Nova Retail Group - Renewal Discussion
+helixdata.io,75,CRITICAL,2.3,0.4,True,False,1,1,4.0,2026-03-17 11:45:00+00:00,Aegis / Helix Data - Post-Incident Review
+ironworkscorp.com,75,CRITICAL,2.6,0.32,True,False,1,1,4.0,2026-04-14 13:45:00+00:00,Aegis / Ironworks Corp - Vendor Comparison Discussion
+brightpathcommerce.com,60,HIGH,3.4,0.1,True,True,3,1,4.0,2026-04-22 15:30:00+00:00,Aegis / Brightpath Commerce - Competitive Evaluation
+ridgelinelogistics.com,55,HIGH,2.63,0.31,False,False,3,3,4.0,2026-03-14 17:15:00+00:00,Support Case #5889 - Ridgeline Logistics Detect Latency Issues
+ironcladfinancial.com,50,HIGH,2.8,0.12,True,False,1,1,4.0,2026-03-28 12:30:00+00:00,Aegis / Ironclad Financial - Account Recovery Check-in
+summittrust.com,50,HIGH,2.87,0.24,True,True,3,2,4.0,2026-04-15 12:30:00+00:00,Support Case #6147 - Summit Trust Detect Alert Delays
+steelpointmfg.com,50,HIGH,2.6,0.19,True,False,2,2,4.0,2026-03-24 17:45:00+00:00,Aegis / Steelpoint Manufacturing - Contract Review
+meridiancapital.com,40,MEDIUM,3.17,0.14,True,False,3,3,4.0,2026-03-26 14:00:00+00:00,Support Case #1514 - Meridian Capital Granular Restore Request
+silverlinebrands.com,40,MEDIUM,3.38,0.19,False,True,4,3,4.0,2026-04-18 09:15:00+00:00,Support Case #7570 - Silverline Brands Comply v2 License Upgrade
+redwoodclinical.com,20,LOW,4.0,0.05,True,False,2,1,4.0,2026-04-26 13:30:00+00:00,Aegis / Redwood Clinical - ISO 27001 Preparation
+atlasprecision.com,20,LOW,4.0,0.02,True,True,2,1,3.5,2026-04-28 12:45:00+00:00,Aegis / Atlas Precision - Annual Review & Renewal
+pineridge.io,20,LOW,4.7,0.0,True,True,1,1,4.0,2026-03-03 15:15:00+00:00,Aegis / Pineridge Systems - Q1 Business Review
+bridgeporthealth.com,20,LOW,4.1,0.07,True,True,2,1,3.5,2026-04-23 13:30:00+00:00,Aegis / Bridgeport Health - Renewal Finalization
+blackridgeinvest.com,20,LOW,3.95,0.16,True,True,4,2,4.0,2026-04-25 17:15:00+00:00,Support Case #8811 - Blackridge Investments Custom Compliance Template
+axiomlabs.dev,20,LOW,4.2,0.0,True,True,1,1,4.0,2026-04-17 09:45:00+00:00,Aegis / Axiom Labs - Multi-Year Renewal
+coastalliving.com,20,LOW,3.52,0.2,True,False,4,2,4.0,2026-04-19 15:15:00+00:00,Aegis / Coastal Living Co - Protect Module Expansion
+stratoscloud.io,0,LOW,3.55,0.15,False,False,2,1,3.5,2026-04-22 12:30:00+00:00,Support Case #3536 - Stratos Cloud LogVault Integration Timeout
+harborviewbank.com,0,LOW,3.9,0.08,False,False,1,1,4.0,2026-03-05 15:30:00+00:00,Aegis / Harborview Banking - Threat Detection Tuning
+clearwatermed.com,0,LOW,3.6,0.22,False,False,2,2,4.0,2026-04-10 17:30:00+00:00,Support Case #8179 - Clearwater Medical Overage Charges Dispute
+frostbyte.ai,0,LOW,4.25,0.05,False,False,2,1,4.0,2026-04-25 14:45:00+00:00,Aegis / Frostbyte AI - Product Feedback
+crestlinewealth.com,0,LOW,3.67,0.11,False,True,3,2,4.0,2026-04-27 10:15:00+00:00,Support Case #7615 - Crestline Wealth Group Policy Sync Delay
+forgeindustries.com,0,LOW,4.1,0.02,False,False,3,3,4.0,2026-04-09 11:15:00+00:00,Aegis / Forge Industries - PCI DSS Compliance Review
+nimbusplatform.com,0,LOW,4.15,0.01,False,False,2,1,4.0,2026-04-01 16:15:00+00:00,Aegis / Nimbus Platform - Comply v2 Preview
+vantahealth.com,0,LOW,3.55,0.22,False,False,2,2,4.0,2026-02-28 17:30:00+00:00,Aegis / Vanta Health Systems - Backup Strategy Workshop
+pinnacleins.com,0,LOW,3.6,0.09,False,False,1,1,4.0,2026-04-16 13:00:00+00:00,Aegis / Pinnacle Insurance - Detect Roadmap Review
+maplewoodgoods.com,0,LOW,4.8,0.03,False,False,1,1,4.0,2026-02-27 14:45:00+00:00,Aegis / Maplewood Goods - SOC 2 Prep Review
+keystonehealth.com,0,LOW,4.4,0.0,False,True,1,1,4.0,2026-03-09 16:45:00+00:00,Aegis / Keystone Health - Renewal Planning
